@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+.env
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Database & SQLite logs
+*.db
+posture_logs.db
+
+# macOS System Files
+.DS_Store
+
+# IDE Settings
+.vscode/
+.idea/
