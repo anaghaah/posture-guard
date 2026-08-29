@@ -1,9 +1,9 @@
 streamlit
+streamlit-webrtc
+av
 pandas
 plotly
 opencv-python-headless
 mediapipe
 protobuf
 numpy<2.0.0
-streamlit-webrtc
-av
